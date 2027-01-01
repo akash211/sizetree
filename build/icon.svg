@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b93ff"/>
+      <stop offset="0.52" stop-color="#5f70ff"/>
+      <stop offset="1" stop-color="#1fc8e8"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 70) rotate(48) scale(360 300)">
+      <stop stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="70" y="80" width="372" height="360" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#0a1024" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="116" fill="url(#shine)"/>
+  <rect x="25.5" y="25.5" width="461" height="461" rx="114.5" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="3"/>
+  <g filter="url(#shadow)">
+    <rect x="104" y="104" width="176" height="304" rx="34" fill="#ffffff" fill-opacity="0.96"/>
+    <rect x="300" y="104" width="108" height="144" rx="28" fill="#ffffff" fill-opacity="0.82"/>
+    <rect x="300" y="268" width="108" height="140" rx="28" fill="#ffffff" fill-opacity="0.6"/>
+  </g>
+</svg>
